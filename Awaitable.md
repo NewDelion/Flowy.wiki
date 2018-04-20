@@ -10,7 +10,7 @@ $event = yield \Flowy\listen({ ~~~ }Event::class);
 ```php
 $event = yield \Flowy\listen(PlayerChatEvent::class);
 ```
-また、以下のように複数のイベントを同時に待機することも可能です。
+また、listenの引数は可変長なので以下のように記述することで複数のイベントを同時に待機することも可能です。
 ```php
 $event = yield \Flowy\listen(PlayerJoinEvent::class, PlayerQuitEvent::class);
 ```
